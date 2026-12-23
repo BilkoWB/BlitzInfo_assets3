@@ -4,6 +4,125 @@
  "brdf": "brdf_lut.png",
  "hangars": [
   {
+   "key": "hangar_depot",
+   "event": false,
+   "scenes": [
+    {
+     "scene": "hangar_depot",
+     "revisions": [
+      {
+       "from": "2026-12-23",
+       "to": "2026-12-23",
+       "first": "12.0",
+       "last": "12.0",
+       "builds": 1,
+       "game": "12.0",
+       "pic": "18450f68a139ecef67cf1bf8c300c7fb",
+       "view": {
+        "spot": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "fwd": [
+         1.0,
+         0.0
+        ]
+       },
+       "scene": "6c5a8d339c0f85803b372d60b309a3fe",
+       "geom": "ced68dc812e7e5443c21986592f6ac99",
+       "hm": null,
+       "flora": null,
+       "inst": "41cb0c8ffb74318d6420397430b3ebcf",
+       "packs": [
+        "061ff5f48103f47d7db63529236672ee",
+        "14f0a888d9e130ee55fa2b41315e985d",
+        "18b9fd9426e53d3c3c157714d135c163",
+        "20665e7565ab04694fb60b0806ff9c51",
+        "41889faf1155ce0877f0bcc444d583ac",
+        "83b5652ad7af9434f924ff0e5e2f11a2",
+        "a33dce8b768f7afcc75fd20ac02c227b",
+        "bf356545ed1316ce5619c16021d8340d"
+       ],
+       "bytes": 63542213,
+       "templates": "2972df86ba98e0c4991f99ceec1813bb",
+       "src": "9292382311fbd398d4390e5ea618ce86",
+       "wf": 7
+      }
+     ]
+    }
+   ],
+   "dir": "hangars/hangar_depot",
+   "from": "2026-12-23",
+   "to": "2026-12-23",
+   "thumb": {
+    "full": "30f302ba7884e3449dbd0d768c3182b3",
+    "small": "47014b9cb8931bebaab447805dc5ec06",
+    "src": "9292382311fbd398d4390e5ea618ce86"
+   }
+  },
+  {
+   "key": "hangar_ny_2027",
+   "event": true,
+   "scenes": [
+    {
+     "scene": "hangar_ny_2027",
+     "revisions": [
+      {
+       "from": "2026-12-23",
+       "to": "2026-12-23",
+       "first": "12.0",
+       "last": "12.0",
+       "builds": 1,
+       "game": "12.0",
+       "pic": "40fe64f4f45044165e347622b17a91b8",
+       "view": {
+        "spot": [
+         -16.15,
+         -91.3,
+         60.8
+        ],
+        "fwd": [
+         0.0,
+         -1.0
+        ]
+       },
+       "scene": "b997e162c54df0c1f79f66b6cd867262",
+       "geom": "ca74d2db54d03f7a9051a5d86cd6938c",
+       "hm": "07c813ce1debe1f11acf24445329026d",
+       "flora": null,
+       "inst": "252d52892caaf75f3633dbccf4bf022d",
+       "packs": [
+        "110a3968a1be7eebbd57ab0610f0bee8",
+        "16c730e1e27f78307b33d283af629522",
+        "2dd9db532aac90d98670d5121a7e97e3",
+        "2f3764e6007ab246452bac27c02746a0",
+        "495c0437bc7baf573ad6d86ff9e48e5a",
+        "5e2a660d68fef411c4d3b7d24d554eb0",
+        "646fdca5447510b02e84022fa92c6453",
+        "b7e50f6fdb01c39fa3ee137565fdf490",
+        "c7d6383655b5e0269d238a4749630da5",
+        "e329f52ae4df0ba3785495c05cbf09a1",
+        "e34a1d210a45c308d6c2d1ffa52c2cfa"
+       ],
+       "bytes": 99844455,
+       "templates": "77b180f0dea9e756962a72cba47bd9d3",
+       "src": "3674227dd75b10c8a17b8c3e5be509ed",
+       "wf": 7
+      }
+     ]
+    }
+   ],
+   "dir": "hangars/ny_2027",
+   "from": "2026-12-23",
+   "to": "2026-12-23",
+   "thumb": {
+    "full": "89e8f941839fcc55be5e172b9af83003",
+    "small": "2fcdbb6edd8cffd75c9f7b5bb1c14677",
+    "src": "3674227dd75b10c8a17b8c3e5be509ed"
+   }
+  },
+  {
    "key": "hangar_collab_2026",
    "event": true,
    "scenes": [
@@ -12,10 +131,10 @@
      "revisions": [
       {
        "from": "2026-11-10",
-       "to": "2026-11-10",
+       "to": "2026-12-23",
        "first": "11.21.0_1",
-       "last": "11.21.0_1",
-       "builds": 1,
+       "last": "12.0",
+       "builds": 2,
        "game": "11.21.0_1",
        "pic": "256c47dac8ee32ec4d9186c7e41344a0",
        "view": {
@@ -52,7 +171,7 @@
     }
    ],
    "from": "2026-11-10",
-   "to": "2026-11-10",
+   "to": "2026-12-23",
    "thumb": {
     "full": "758be8c3f069ffe560f7b65536904772",
     "small": "abbc0fc00024ff2d346f9b31f8ce5e7b",
