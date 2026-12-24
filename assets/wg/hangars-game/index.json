@@ -17,7 +17,7 @@
        "last": "12.0",
        "builds": 1,
        "game": "12.0",
-       "pic": "18450f68a139ecef67cf1bf8c300c7fb",
+       "pic": "54ae5b2c72a724e5552ca768a811d53f",
        "view": {
         "spot": [
          0.0,
@@ -29,7 +29,7 @@
          0.0
         ]
        },
-       "scene": "6c5a8d339c0f85803b372d60b309a3fe",
+       "scene": "b9aa1d8a61e3abab10db4cdf4d5beb19",
        "geom": "ced68dc812e7e5443c21986592f6ac99",
        "hm": null,
        "flora": null,
@@ -44,9 +44,9 @@
         "a33dce8b768f7afcc75fd20ac02c227b",
         "bf356545ed1316ce5619c16021d8340d"
        ],
-       "bytes": 63542213,
-       "templates": "2972df86ba98e0c4991f99ceec1813bb",
-       "src": "9292382311fbd398d4390e5ea618ce86",
+       "bytes": 65254448,
+       "templates": "da08a7ee37d20a3fa63d30696aae3331",
+       "src": "3fd98b87368f32b2c5d6377c4986146e",
        "wf": 7
       }
      ]
@@ -58,7 +58,7 @@
    "thumb": {
     "full": "30f302ba7884e3449dbd0d768c3182b3",
     "small": "47014b9cb8931bebaab447805dc5ec06",
-    "src": "9292382311fbd398d4390e5ea618ce86"
+    "src": "3fd98b87368f32b2c5d6377c4986146e"
    }
   },
   {
